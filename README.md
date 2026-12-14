@@ -90,12 +90,6 @@
         alt="GameMaker:HTML5 loading screen"
         style="display: none"
       />
-      <!-- Create the canvas element the game draws to -->
-      <canvas id="canvas" width="960" height="540">
-        <p>Your browser doesn't support HTML5 canvas.</p>
-      </canvas>
-    </div>
-
     <!-- Run the game code -->
     <script
       type="text/javascript"
